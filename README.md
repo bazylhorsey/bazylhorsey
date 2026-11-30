@@ -8,7 +8,7 @@
 </a>
 </p>
 
-I build production AI from zero and keep it running on customer sites, where the cameras, the network and the IT team all belong to someone else. I write much of the code and hire the people who write the rest.
+I build production AI from zero and keep it running on customer sites, where the devices, the network and the IT team all belong to someone else. I write much of the code and hire the people who write the rest.
 
 | 20 | 9 | 131 | 3 min | 26 ms |
 |:--|:--|:--|:--|:--|
