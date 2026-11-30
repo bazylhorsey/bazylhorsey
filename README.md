@@ -11,15 +11,15 @@
 I build production AI from zero and keep it running on customer sites, where the devices, the network and the IT team all belong to someone else. I write much of the code and hire the people who write the rest.
 
 ### Arvist, CTO, 2023 to 2026
+Vision AI for quality inspection and safety. Techstars '22, then a $4M seed led by Rackhouse.
+
 | 20 | 9 | 131 | 3 min | 26 ms |
 |:--|:--|:--|:--|:--|
 | customer deployments from the first commit | engineers, grown from just me | releases in one quarter | median first response to a customer | per inference, down from 400 ms |
 
-Vision AI for quality inspection and safety. Techstars '22, then a $4M seed led by Rackhouse.
-
-- Took the platform from its first commit to about 20 customer sites across five product lines.
+- Took the platform from its first commit to five product lines.
 - Put agents and MCP into the platform. That work became its own product line, Claims Management.
-- Grew engineering from just me to nine, with agents doing code review and site diagnosis.
+- Ran engineering team with agents doing code review and site diagnosis.
 - Used frontier models for reasoning and small in-house models where latency and cost matter.
 - As CISO, led ISO 27001:2022 certification and SOC 2 Type I readiness from zero.
 - Sole technical lead on a DoD-funded MxD ergonomic safety AI project.
