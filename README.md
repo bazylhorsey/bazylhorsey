@@ -37,7 +37,7 @@ Before Arvist: CTO at Koloni, a smart-locker IoT company backed by Jason Calacan
 | [prompt-rust](https://github.com/bazylhorsey/prompt-rust) | Python's `input()` for Rust, on crates.io. Grew out of my request in [rust-lang/rust#117852](https://github.com/rust-lang/rust/issues/117852), and now my API change proposal to bring it into std, [libs-team#970](https://github.com/rust-lang/libs-team/issues/970). |
 | [iroh-odin](https://github.com/bazylhorsey/iroh-odin) | Odin SDK for [iroh](https://iroh.computer): dial a peer by public key and get a direct, encrypted QUIC connection. |
 
-Upstream fixes merged in [Roboflow Inference](https://github.com/roboflow/inference/pull/3486), [Lustre](https://github.com/lustre-labs/lustre/pulls?q=is%3Apr+author%3Abazylhorsey) and [Frigate](https://github.com/blakeblackshear/frigate/pull/14854), plus PRs to the [Roboflow Python SDK](https://github.com/roboflow/roboflow-python/pull/605) and [iroh-c-ffi](https://github.com/n0-computer/iroh-c-ffi/pull/90).
+Upstream fixes merged in [Roboflow Inference](https://github.com/roboflow/inference/pull/3486), [Lustre](https://github.com/lustre-labs/lustre/pulls?q=is%3Apr+author%3Abazylhorsey), [Frigate](https://github.com/blakeblackshear/frigate/pull/14854) and the [async FastAPI + SQLModel template](https://github.com/vargasjona/fastapi-alembic-sqlmodel-async/pulls?q=is%3Apr+author%3Abazylhorsey), plus PRs to the [Roboflow Python SDK](https://github.com/roboflow/roboflow-python/pull/605) and [iroh-c-ffi](https://github.com/n0-computer/iroh-c-ffi/pull/90).
 
 ### Writing
 
