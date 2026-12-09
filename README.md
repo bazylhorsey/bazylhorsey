@@ -30,12 +30,14 @@ Before Arvist: CTO at Koloni, a smart-locker IoT company backed by Jason Calacan
 
 | Project | What it is |
 |:--|:--|
-| [Jorn](https://github.com/bazylhorsey/jorn) | Elm web framework. Write the UI once, decide at deploy time where it runs. My site runs on it. |
-| [obsidian-mcp-server](https://github.com/bazylhorsey/obsidian-mcp-server) | MCP server that connects Obsidian vaults to Claude Desktop and other AI tools. |
-| [memkv](https://github.com/bazylhorsey/memkv) | Valkey-style key-value store in PostgreSQL 19 shared memory, written in C. |
+| [Jorn](https://github.com/bazylhorsey/jorn) | Elm web framework, now at 1.0. Write the UI once, then decide at deploy time whether each piece runs in the browser, on a server or as a static site. My site runs on it. |
+| [memkv](https://github.com/bazylhorsey/memkv) | Key-value store inside PostgreSQL 17 to 19, written in C. Strings, counters, hashes, sorted sets, lists, TTLs and rate limits in shared memory, committing in the same transaction as your rows. |
+| [mcp-server-obsidian](https://github.com/bazylhorsey/mcp-server-obsidian) | MCP server for Obsidian vaults: notes, search, the link graph, canvas and Dataview-style queries. Reads the vault folder directly, no plugin. On npm. |
+| [linear-to-github](https://github.com/bazylhorsey/linear-to-github) | Moves a Linear workspace to GitHub Issues with comments, sub-issues, statuses and files. Plans like Terraform and picks up where it left off. On npm. |
 | [prompt-rust](https://github.com/bazylhorsey/prompt-rust) | Python's `input()` for Rust, on crates.io. Grew out of my request in [rust-lang/rust#117852](https://github.com/rust-lang/rust/issues/117852). |
+| [iroh-odin](https://github.com/bazylhorsey/iroh-odin) | Odin SDK for [iroh](https://iroh.computer): dial a peer by public key and get a direct, encrypted QUIC connection. |
 
-Upstream fixes merged in [Roboflow Inference](https://github.com/roboflow/inference/pull/3486) and [Frigate](https://github.com/blakeblackshear/frigate/pull/14854), plus PRs to [Lustre](https://github.com/lustre-labs/lustre/pulls?q=is%3Apr+author%3Abazylhorsey).
+Upstream fixes merged in [Roboflow Inference](https://github.com/roboflow/inference/pull/3486), [Lustre](https://github.com/lustre-labs/lustre/pulls?q=is%3Apr+author%3Abazylhorsey) and [Frigate](https://github.com/blakeblackshear/frigate/pull/14854), plus PRs to the [Roboflow Python SDK](https://github.com/roboflow/roboflow-python/pull/605) and [iroh-c-ffi](https://github.com/n0-computer/iroh-c-ffi/pull/90).
 
 ### Writing
 
