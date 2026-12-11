@@ -8,24 +8,24 @@
 </a>
 </p>
 
-I build production AI from zero and keep it running on customer sites, where the devices, the network and the IT team all belong to someone else. I write much of the code and hire the people who write the rest.
+I build production AI from zero and keep it running on customer sites, where the devices, the network and the IT team all belong to someone else. I set the mission, hire the team that writes most of the code, and still build core pieces myself.
 
 ### Arvist, CTO, 2023 to 2026
 Vision AI for quality inspection and safety. Techstars '22, then a $4M seed led by Rackhouse.
 
-| 20 | 9 | 131 | 3 min | 26 ms |
+| 20 | 9 | 3× | 131 | 26 ms |
 |:--|:--|:--|:--|:--|
-| customer deployments from the first commit | engineers, grown from just me | releases in one quarter | median first response to a customer | per inference, down from 400 ms |
+| customer deployments from the first commit | engineers, grown from just me | team throughput, to about 300 merged PRs a quarter | releases in one quarter | per inference, down from 400 ms |
 
 - Took the platform from its first commit to five product lines.
-- Designed and built the first claims agent (Claude over MCP). It grew into its own product line, Claims Management.
-- Hand-built core pieces that shipped: the encrypted edge OS installer, direct WMS/ERP integrations, the alerting service and the original CI/CD.
 - Ran engineering team with agents doing code review and site diagnosis.
+- Designed and built the first claims agent (Claude over MCP). It grew into its own product line, Claims Management.
+- Still hand-built core pieces that shipped: the encrypted edge OS installer, direct WMS/ERP integrations, the alerting service and the original CI/CD.
 - Used frontier models for reasoning and small in-house models where latency and cost matter.
 - As CISO, led ISO 27001:2022 certification and SOC 2 Type I readiness from zero.
 - Sole technical lead on a DoD-funded MxD ergonomic safety AI project.
 
-Before Arvist: CTO at Koloni, a smart-locker IoT company backed by Jason Calacanis, and CEO of Levity, a software studio that built client apps.
+Before Arvist: CTO at Koloni, a smart-locker IoT company backed by Jason Calacanis, and CEO of Levity, a software studio that built client apps. Full history in my [resume (PDF)](https://bazylhorsey.github.io/Bazyl_Horsey_Resume.pdf).
 
 ### Open source
 
