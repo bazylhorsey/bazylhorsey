@@ -18,13 +18,14 @@ Vision AI for quality inspection and safety. Techstars '22, then a $4M seed led 
 | customer deployments from the first commit | engineers, grown from just me | releases in one quarter | median first response to a customer | per inference, down from 400 ms |
 
 - Took the platform from its first commit to five product lines.
-- Put agents and MCP into the platform. That work became its own product line, Claims Management.
+- Designed and built the first claims agent (Claude over MCP). It grew into its own product line, Claims Management.
+- Hand-built core pieces that shipped: the encrypted edge OS installer, direct WMS/ERP integrations, the alerting service and the original CI/CD.
 - Ran engineering team with agents doing code review and site diagnosis.
 - Used frontier models for reasoning and small in-house models where latency and cost matter.
 - As CISO, led ISO 27001:2022 certification and SOC 2 Type I readiness from zero.
 - Sole technical lead on a DoD-funded MxD ergonomic safety AI project.
 
-Before Arvist: CTO at Koloni, a smart-locker IoT company backed by Jason Calacanis, and co-founder and CEO of Levity.
+Before Arvist: CTO at Koloni, a smart-locker IoT company backed by Jason Calacanis, and CEO of Levity, a software studio that built client apps.
 
 ### Open source
 
