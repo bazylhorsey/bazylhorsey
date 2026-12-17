@@ -29,7 +29,9 @@ Before Arvist: CTO at Koloni, a smart-locker IoT company backed by Jason Calacan
 
 ### Open source
 
-Upstream fixes merged in [Roboflow Inference](https://github.com/roboflow/inference/pull/3486), [Lustre](https://github.com/lustre-labs/lustre/pulls?q=is%3Apr+author%3Abazylhorsey), [Frigate](https://github.com/blakeblackshear/frigate/pull/14854) and the [async FastAPI + SQLModel template](https://github.com/vargasjona/fastapi-alembic-sqlmodel-async/pulls?q=is%3Apr+author%3Abazylhorsey), plus PRs to the [Roboflow Python SDK](https://github.com/roboflow/roboflow-python/pull/605) and [iroh-c-ffi](https://github.com/n0-computer/iroh-c-ffi/pull/90).
+In Rust, my [`std::io::parse_line`](https://github.com/rust-lang/libs-team/issues/970) was accepted by the libs team for the standard library, and I'm implementing it in [rust-lang/rust#167662](https://github.com/rust-lang/rust/pull/167662). I also proposed a [follow-up](https://github.com/rust-lang/libs-team/issues/979) for any reader, co-authored [RFC 3799](https://github.com/rust-lang/rfcs/pull/3799) for `input!` macros on top, and ship the same API on stable as [prompt-rust](https://crates.io/crates/prompt-rust).
+
+Upstream fixes merged in [Roboflow Inference](https://github.com/roboflow/inference/pull/3486), [Lustre](https://github.com/lustre-labs/lustre/pulls?q=is%3Apr+author%3Abazylhorsey), [Frigate](https://github.com/blakeblackshear/frigate/pull/14854) and the [async FastAPI + SQLModel template](https://github.com/vargasjona/fastapi-alembic-sqlmodel-async/pulls?q=is%3Apr+author%3Abazylhorsey), plus PRs to [Lustre's server components](https://github.com/lustre-labs/lustre/pull/524), the [Roboflow Python SDK](https://github.com/roboflow/roboflow-python/pull/605) and [iroh-c-ffi](https://github.com/n0-computer/iroh-c-ffi/pull/90).
 
 ### Writing
 
